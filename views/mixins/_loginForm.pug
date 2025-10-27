@@ -1,0 +1,11 @@
+mixin loginForm()
+  form.form(action="/login" method="POST" enctype="application/x-www-form-urlencoded")
+    .mb-3
+      label(for="email" class="form-label") Email Address
+      input.form-control(type="email" name="email" required)
+
+    .mb-3
+      label(for="password" class="form-label") Password
+      input.form-control(type="password" name="password" required)
+
+    button.btn.btn-primary(type="submit") Log in

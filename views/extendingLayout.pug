@@ -1,0 +1,10 @@
+//- thiss pug file extends "layout.pug"
+extends layout
+
+//-In the "layout.pug" there is an element named "block content"
+//-Whatever we indented here, will appear in that part of the layout
+block content
+        h2 sale ends #{utils.moment().endOf('day').fromNow()}
+        pre= utils.dump(locals)
+
+        p Extending a layout
